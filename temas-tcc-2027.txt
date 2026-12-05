@@ -1,0 +1,27 @@
+Proposta de Tema 1:
+
+=> LLM para Reparo Automático de Software
+
+
+Grandes modelos de linguagem (LLMs) mostraram-se eficazes na correção automatizada de programas (APR).
+O APR visa reduzir o enorme custo de manutenção de software, corrigindo automaticamente os bugs assim 
+que são detectados. O trabalho de TCC consiste em realizar experimentos com projetos Java no dataset 
+ManySStuBs4J com diversos LLMs diferentes (Gemini do Google, Claude da Anthropic, Llama da Meta). 
+O objetivo é usar engenharia de prompt e fine-tuning para corrigir diferentes tipos de bugs e 
+identificar qual LLM foi mais efetivo neste processo de correção.
+
+
+Proposta de Tema 2:
+
+=> LLM aplicado para Geração de Teste Unitário Automatizado
+
+O teste unitário é uma técnica essencial, porém trabalhosa, para verificar software e mitigar riscos 
+de regressão. Embora os métodos automatizados clássicos explorem de forma eficaz as estruturas de 
+programas, eles frequentemente carecem das informações semânticas necessárias para gerar entradas e 
+asserções realistas. Os Grandes Modelos de Linguagem (LLMs) superam essa limitação ao aproveitar seu 
+conhecimento — derivado de dados — sobre a semântica de códigos e padrões de programação. O trabalho
+de TCC consiste em usar engenharia de prompt e fine-tuning para gerar casos de teste escritos em 
+Java usando o framework JUnit 6.
+
+
+Interessou em algum desses temas? Vamos conversar!! Envie um e-mail para edu@cefetmg.br
